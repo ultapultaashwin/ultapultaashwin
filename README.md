@@ -12,15 +12,15 @@ Today I run in-house engineering for **Darb**, Abu Dhabi's app for tolls, parkin
 
 ## Selected work
 
-- **[Darb: from vendor code to an in-house platform](https://ashwinshahi.com/work/darb-platform/)**
+- **[Darb: from vendor code to an in-house platform](https://ashwinshahi.com/work/darb-platform/)**<br>
   A city-scale app moved from "the vendor has the code" to an in-house team that owns production. Live about three months after the rebuild started.
-- **[One governed platform for every AI agent](https://ashwinshahi.com/work/governed-ai-agents/)**
+- **[One governed platform for every AI agent](https://ashwinshahi.com/work/governed-ai-agents/)**<br>
   Executive, departmental and personal agents share 40+ skills as versioned packages, reach data only through services, and leave a receipt for every write and send.
-- **[A software factory: agents build, evidence decides, people merge](https://ashwinshahi.com/work/software-factory/)**
+- **[A software factory: agents build, evidence decides, people merge](https://ashwinshahi.com/work/software-factory/)**<br>
   A lead agent takes a Jira ticket, runs developer, QA and reviewer agents, and opens a pull request only on green evidence. A person merges.
-- **[About 36,000 fines in about 45 minutes, zero errors](https://ashwinshahi.com/work/production-ai-agent-run/)**
+- **[About 36,000 fines in about 45 minutes, zero errors](https://ashwinshahi.com/work/production-ai-agent-run/)**<br>
   A production AI-agent run where every doubtful case went to a person.
-- **Payments that never charge twice**
+- **Payments that never charge twice**<br>
   Apple Pay, Google Pay and tokenised cards with idempotency, four-layer confirmation and one ledger synced through Debezium and Kafka into OpenSearch.
 
 ## The road so far
