@@ -6,20 +6,24 @@
   <a href="mailto:ashwinshahi22@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-ashwinshahi22%40gmail.com-ffc72c?style=for-the-badge&logo=gmail&logoColor=111111&labelColor=111111"></a>
 </p>
 
-Head of Development in Abu Dhabi. I build mobility and payment platforms, and I put AI agents into production with a receipt for every decision.
+Head of Development in Abu Dhabi. I put AI agents into production with a receipt for every decision, and I build the mobility and payment platforms they run on.
 
-Today I run in-house engineering for **Darb**, Abu Dhabi's app for tolls, parking, permits, fines and payments. 11+ years, TOGAF certified.
+Today I run in-house engineering for **Darb**, Abu Dhabi's app for tolls, parking, permits, fines and payments. Since October 2025 my own agent has been my digital twin, and it lives in my smart glasses too: I say it, it does it. 11+ years, TOGAF certified.
 
 ## Selected work
 
-- **[Darb: from vendor code to an in-house platform](https://ashwinshahi.com/work/darb-platform/)**<br>
-  A city-scale app moved from "the vendor has the code" to an in-house team that owns production. Live about three months after the rebuild started.
-- **[One governed platform for every AI agent](https://ashwinshahi.com/work/governed-ai-agents/)**<br>
-  Executive, departmental and personal agents share 40+ skills as versioned packages, reach data only through services, and leave a receipt for every write and send.
 - **[A software factory: agents build, evidence decides, people merge](https://ashwinshahi.com/work/software-factory/)**<br>
   A lead agent takes a Jira ticket, runs developer, QA and reviewer agents, and opens a pull request only on green evidence. A person merges.
+- **[One governed platform for every AI agent](https://ashwinshahi.com/work/governed-ai-agents/)**<br>
+  Executive, departmental and personal agents share 40+ skills as versioned packages, reach data only through services, and leave a receipt for every write and send.
+- **[My agent in my glasses: I say it, it does it](https://ashwinshahi.com/work/agent-in-my-glasses/)**<br>
+  On smart glasses it checks live production errors and app numbers, drafts a message to a colleague, sends an email once I say "yes, send", and schedules a follow-up. In meetings it listens, keeps the discussion going, translates, and runs a teleprompter that follows my voice. Off the glasses it investigates incidents, drafts my Teams replies when I'm named, and answers voice notes by voice.
+- **Ask Hamad**<br>
+  Darb's customer assistant, live in the app, becoming a proactive agent that acts only after the customer approves each step.
 - **[About 36,000 fines in about 45 minutes, zero errors](https://ashwinshahi.com/work/production-ai-agent-run/)**<br>
   A production AI-agent run where every doubtful case went to a person.
+- **[Darb: from vendor code to an in-house platform](https://ashwinshahi.com/work/darb-platform/)**<br>
+  A city-scale app moved from "the vendor has the code" to an in-house team that owns production. Live about three months after the rebuild started, shown at GITEX 2026.
 - **Payments that never charge twice**<br>
   Apple Pay, Google Pay and tokenised cards with idempotency, four-layer confirmation and one ledger synced through Debezium and Kafka into OpenSearch.
 
@@ -34,7 +38,7 @@ Today I run in-house engineering for **Darb**, Abu Dhabi's app for tolls, parkin
 
 ## What I work with
 
-`Applied AI` `AI agents` `AI governance` `Decision traceability` `Enterprise architecture` `Event-driven microservices` `Digital payments` `Microsoft Azure` `Kubernetes` `Kafka` `Adobe Commerce`
+`Applied AI` `AI agents` `Wearable AI` `AI governance` `Decision traceability` `Enterprise architecture` `Event-driven microservices` `Digital payments` `Microsoft Azure` `Kubernetes` `Kafka` `Adobe Commerce`
 
 Certified: TOGAF Business Architecture (The Open Group) · Adobe Certified Expert, Magento Commerce Cloud Developer · Claude Code in Action and Introduction to Model Context Protocol (Anthropic)
 
