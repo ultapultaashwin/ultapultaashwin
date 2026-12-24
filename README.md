@@ -40,7 +40,7 @@ Today I run in-house engineering for **Darb**, Abu Dhabi's app for tolls, parkin
 
 `Applied AI` `AI agents` `Wearable AI` `AI governance` `Decision traceability` `Enterprise architecture` `Event-driven microservices` `Digital payments` `Microsoft Azure` `Kubernetes` `Kafka` `Adobe Commerce`
 
-Certified: TOGAF Business Architecture (The Open Group) · Adobe Certified Expert, Magento Commerce Cloud Developer · Claude Code in Action and Introduction to Model Context Protocol (Anthropic)
+Certified: KrakenD AI Gateway (KrakenD, 2026) · TOGAF Business Architecture (The Open Group) · Adobe Certified Expert, Magento Commerce Cloud Developer · Claude Code in Action and Introduction to Model Context Protocol (Anthropic)
 
 ## Why this profile is quiet
 
